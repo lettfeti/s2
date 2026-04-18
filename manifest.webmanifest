@@ -1,0 +1,18 @@
+{
+  "name": "Snake 2",
+  "short_name": "Snake 2",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1016",
+  "theme_color": "#0b1016",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='80' fill='%230b1016'/%3E%3Crect x='72' y='216' width='64' height='64' fill='%237fff6a'/%3E%3Crect x='136' y='216' width='64' height='64' fill='%237fff6a'/%3E%3Crect x='200' y='216' width='64' height='64' fill='%237fff6a'/%3E%3Crect x='264' y='152' width='64' height='64' fill='%237fff6a'/%3E%3Crect x='360' y='320' width='64' height='64' rx='32' fill='%23ff6ac0'/%3E%3Ccircle cx='120' cy='120' r='24' fill='%23ffd056'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
